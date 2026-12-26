@@ -2,10 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My First Page</title>
 </head>
 <body>
 <h1>Hello, Web!</h1>
 <p>This is my first HTML page.</p>
+
+ <h2>Learning HTML5</h2>
+    <p>HTML is used to create web pages.</p>
+    <p>It provides the structure of a website.</p>
+    <p>HTML5 introduces new semantic elements and improved functionality.</p>
 </body>
-</html><!-- Second commit - reviewed and final -->
+</html>
+
+
+
+    
