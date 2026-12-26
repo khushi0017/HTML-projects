@@ -6,5 +6,6 @@
 <header><h1>Accessible College Page</h1></header>
 <main id="main"><img src="campus.jpg" alt="College campus building"><p>Welcome to our accessible website.</p>
 <button aria-label="Close menu">X</button></main>
+<footer><p>2026 accessible college</p></footer>
 </body>
 </html>
