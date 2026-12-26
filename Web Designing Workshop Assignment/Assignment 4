@@ -3,7 +3,7 @@
 <head><meta charset="UTF-8"><title>College Portal</title></head>
 <body>
 <header><h1>College Portal</h1></header>
-<nav><a href="#">Home</a> | <a href="#">Courses</a></nav>
+<nav><a href="#">Home</a> | <a href="#">Courses</a>|<a href='#'>Contact</a></nav>
 <main><article><h2>Admission Open</h2><p>Apply before 30 June.</p></article></main>
 <aside><p>Notice: Library closed Sunday.</p></aside>
 <footer><p>&copy; 2026 College</p></footer>
